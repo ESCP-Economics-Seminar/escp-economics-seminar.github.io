@@ -120,7 +120,7 @@ const SEMINARS = [
     campus: 'Paris',
     location: 'TBC',
     title: 'TBC',
-    abstract: 'TBC',
+    abstract: 'This paper investigates how the European Investment Bank (EIB) should allocate its financing across countries and investment types to jointly promote economic convergence and the green transition in the euro area. We develop a two-country monetary-union general equilibrium framework featuring core and peripheral economies, green and brown capital, environmental externalities, real, nominal, and financial frictions, and an EIB sector allocating financing across economies and investment types. We show that, under fixed allocation shares, the EIB faces a trade-off between reducing the investment gap and the green investment gap: policies targeting one dimension may worsen the other. This trade-off disappears when both objectives are jointly considered and does not re-emerge when shortand medium-run adjustment dynamics are incorporated into the policy criterion. We then introduce state-dependent allocation shares and show that greater allocation flexibility can reduce the green investment gap more effectively than optimal fixed-share policies. Finally, allowing EIB financing to be partially fungible across green and brown projects weakens the EIB’s effectiveness in reducing the green investment gap. Overall, our results support an EIB strategy combining a strong climate mandate, flexible state-dependent allocation decisions, and sufficiently targeted financing.',
     speaker: {
       name: 'Corentin Roussel',
       affiliation: 'University of Strasbourg',
