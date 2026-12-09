@@ -79,11 +79,12 @@ const SEMINARS = [
     links: {}
   },
   {
+    // Keep the event ID stable when rescheduling calendar downloads.
     id: '2026-12-17-hubert',
-    date: '2026-12-17',
+    date: '2027-02-24',
     time: '12:15–13:15 (Paris time)',
     campus: 'Paris',
-    location: 'Room 754 OWL',
+    location: 'TBC',
     title: 'The Overdelivery Premium: When Monetary Policy Decisions Exceed Market Expectations',
     jointWith: 'Michael Ehrmann',
     abstract: 'Monetary policy effects are usually identified through surprises. We explore whether their effects differ when central banks exceed market expectations (\u201coverdelivery\u201d) versus fall short (\u201cunderdelivery\u201d). We argue that these cases arise under fundamentally different conditions. As a result, they might send signals of different strength. Using panel evidence across 14 economies and US and euro area time-series evidence, we document that short-term interest rates respond up to ten times more to overdelivery surprises. Furthermore, they carry different informational content: overdelivery triggers macroeconomic forecast revisions consistent with central bank information effects, while underdelivery generates revisions in line with standard monetary transmission.',
@@ -99,7 +100,7 @@ const SEMINARS = [
   {
     id: '2027-01-20-carrer',
     date: '2027-01-20',
-    time: 'TBC',
+    time: '12:15–13:15 (Paris time)',
     campus: 'Turin',
     location: 'TBC',
     title: 'TBC',
@@ -116,7 +117,7 @@ const SEMINARS = [
   {
     id: '2027-02-03-roussel',
     date: '2027-02-03',
-    time: 'TBC',
+    time: '12:15–13:15 (Paris time)',
     campus: 'Paris',
     location: 'TBC',
     title: 'The European Investment Bank and the Twin Investment Challenge: Closing the Green and Investment Gaps in the Euro Area',
@@ -133,7 +134,7 @@ const SEMINARS = [
   {
     id: '2027-03-10-tura',
     date: '2027-03-10',
-    time: 'TBC',
+    time: '12:15–13:15 (Paris time)',
     campus: 'Turin',
     location: 'Room 201',
     title: 'TBC',
@@ -150,9 +151,10 @@ const SEMINARS = [
     links: {}
   },
   {
+    // Keep the event ID stable when rescheduling calendar downloads.
     id: '2027-03-17-galli',
-    date: '2027-03-17',
-    time: 'TBC',
+    date: '2027-05-05',
+    time: '12:15–13:15 (Paris time)',
     campus: 'Madrid',
     location: 'TBC',
     title: 'TBC',
@@ -169,7 +171,7 @@ const SEMINARS = [
   {
     id: '2027-04-14-rimbaud',
     date: '2027-04-14',
-    time: 'TBC',
+    time: '12:15–13:15 (Paris time)',
     campus: 'Paris',
     location: 'TBC',
     title: 'TBC',
@@ -180,6 +182,22 @@ const SEMINARS = [
       website: '',
       photo: 'assets/img/speakers/claire-rimbaud.jpg',
       photoPosition: 'center 30%'
+    },
+    links: {}
+  },
+  {
+    id: '2027-05-26-rachedi',
+    date: '2027-05-26',
+    time: '12:15–13:15 (Paris time)',
+    campus: 'Madrid',
+    location: 'TBC',
+    title: 'TBC',
+    abstract: 'TBC',
+    speaker: {
+      name: 'Omar Rachedi',
+      affiliation: 'Esade Business School',
+      website: 'https://www.esade.edu/faculty/omar.rachedi',
+      photo: ''
     },
     links: {}
   },

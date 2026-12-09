@@ -325,6 +325,10 @@ img { max-width: 100%; display: block; }
 .section--alt { background: var(--bg-2); border-block: 1px solid var(--line); }
 .section__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2.4rem; }
 .section__title { font-size: clamp(1.9rem, 3.6vw, 2.7rem); font-weight: 800; }
+.programme-time { margin: 0 0 1.2rem; color: var(--muted); }
+.programme-update { margin: 0 0 1.2rem; padding-left: 1rem; border-left: 3px solid var(--brand); }
+.programme-note { margin: 1.4rem 0 0; color: var(--muted); }
+.programme-note strong { color: var(--text); }
 
 /* Filters */
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; }

@@ -110,3 +110,8 @@ SeminarSeries/
 - The Fall 2026 schedule contains confirmed dates and speakers. Details that
   have not yet been supplied are marked **TBC**.
 - Contact details and organiser website links are maintained in `index.html`.
+- The live Google Sheet's `Planning` tab is the reference for schedule updates.
+  Check all-campus availability before confirming a newly proposed date.
+- Keep an existing seminar's `id` unchanged when its date moves: calendar
+  downloads use it as the event UID. Individual downloaded events still do
+  not update automatically.
