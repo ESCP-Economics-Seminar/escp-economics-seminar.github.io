@@ -197,7 +197,10 @@ const SEMINARS = [
       name: 'Omar Rachedi',
       affiliation: 'Esade Business School',
       website: 'https://www.esade.edu/faculty/omar.rachedi',
-      photo: ''
+      photo: 'assets/img/speakers/omar-rachedi.jpg',
+      photoPosition: 'center center',
+      photoFit: 'contain',
+      photoBackground: '#25323a'
     },
     links: {}
   },

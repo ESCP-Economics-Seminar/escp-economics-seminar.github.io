@@ -14,3 +14,4 @@ optimized locally for reliable website rendering.
 - Giulia Tura: https://cepr.org/about/people/giulia-tura
 - Carlo Galli: https://carlogalli.github.io/
 - Claire Rimbaud: https://sites.google.com/view/claire-rimbaud/home
+- Omar Rachedi: https://www.esade.edu/faculty/omar.rachedi (image: https://www.esade.edu/fotos/6/4/4024446.jpg)
